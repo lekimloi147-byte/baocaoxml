@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File mẫu phường gửi về: 1 yêu cầu mới, 1 đã có, 1 nghi trùng số điện thoại. Dữ liệu mô phỏng. -->
+<danhSachYeuCau>
+  <yeuCau ma="YC021">
+    <hoTen>Huỳnh Thị Tám</hoTen>
+    <sdt>0900000721</sdt>
+    <maKV>KV012</maKV>
+    <diaChi>Thôn 5, cuối đường liên xã</diaChi>
+    <soNguoi>5</soNguoi>
+    <treEm>2</treEm>
+    <nguoiGia>1</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Cần sơ tán, Lương thực</nhuCau>
+    <ngayGui>2026-12-17T06:30:00</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu>Đường vào ngập 1 m, cần xuồng.</ghiChu>
+    <nguon>ToTruong</nguon>
+    <maGoc>a1b2c3d4e5f60718293a4b5c6d7e8f90</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC001">
+    <hoTen>Nguyễn Thị Lan</hoTen>
+    <sdt>0900000301</sdt>
+    <maKV>KV006</maKV>
+    <diaChi>Tổ 12, gần bến cá</diaChi>
+    <soNguoi>6</soNguoi>
+    <treEm>2</treEm>
+    <nguoiGia>1</nguoiGia>
+    <nguoiBenh>1</nguoiBenh>
+    <nhuCau>Cần sơ tán, Thuốc men, Nước uống</nhuCau>
+    <ngayGui>2026-12-17T06:30:00</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu>Nước đã vào nhà, có người cần thuốc huyết áp.</ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000001</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC022">
+    <hoTen>Trương Văn Hùng</hoTen>
+    <sdt>0900000302</sdt>
+    <maKV>KV011</maKV>
+    <diaChi>Tổ 4, đường ven sông</diaChi>
+    <soNguoi>4</soNguoi>
+    <treEm>1</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Nước uống</nhuCau>
+    <ngayGui>2026-12-17T06:30:00</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>BoDam</nguon>
+    <maGoc>b2c3d4e5f60718293a4b5c6d7e8f90a1</maGoc>
+  </yeuCau>
+</danhSachYeuCau>
