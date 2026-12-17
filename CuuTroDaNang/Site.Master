@@ -1,0 +1,42 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="CuuTroDaNang.Site" %>
+<!DOCTYPE html>
+<html lang="vi">
+<head runat="server">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<link rel="icon" href="~/Content/bieu-tuong.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Cảnh báo thiên tai Đà Nẵng" href="~/Rss.ashx">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&amp;display=swap" rel="stylesheet">
+<link href="~/Content/chung.css" rel="stylesheet">
+<link href="~/Content/nguoi-dan.css" rel="stylesheet">
+<asp:ContentPlaceHolder ID="Dau" runat="server" />
+</head>
+<body>
+<a class="nhay-toi" href="#noi-dung">Đến nội dung chính</a>
+<header class="dau-trang">
+  <div class="khung">
+    <a class="ten-web" href="TrangChu.aspx"><img src="Content/bieu-tuong.svg" alt="" width="34" height="34"><span>Cứu trợ Đà Nẵng</span></a>
+    <button class="nut-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Menu chính">
+      <% foreach (var m in Menu) { %><a href="<%: m.Key %>" <%= DangO(m.Key) ? "aria-current=\"page\"" : "" %>><%: m.Value %></a><% } %>
+      <a class="nut phu" href="Default.aspx">Cán bộ đăng nhập</a>
+    </nav>
+  </div>
+</header>
+<div class="bao-mang" id="baoMang" role="status" hidden></div>
+<main id="noi-dung"><asp:ContentPlaceHolder ID="NoiDung" runat="server" /></main>
+<footer class="chan-trang">
+  <div class="khung">
+    <div><strong>Số khẩn cấp</strong><p><a href="tel:112">112</a> Tìm kiếm cứu nạn</p><p><a href="tel:114">114</a> Cứu hỏa, cứu hộ</p><p><a href="tel:115">115</a> Cấp cứu y tế</p></div>
+    <div><strong>Dữ liệu mở</strong><p><a href="Rss.ashx">Nguồn tin RSS</a></p><p><a href="DichVu.asmx">Web service</a></p></div>
+    <div><strong>Về trang này</strong><p>Đồ án môn Công nghệ XML. Mọi cảnh báo, địa điểm và số điện thoại liên hệ trên trang đều là dữ liệu mô phỏng. Khi gặp nguy hiểm thật, hãy gọi 112.</p></div>
+  </div>
+</footer>
+<script src="Scripts/chung.js"></script>
+<script src="Scripts/cho-gui.js"></script>
+<asp:ContentPlaceHolder ID="Cuoi" runat="server" />
+</body>
+</html>
