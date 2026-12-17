@@ -1,0 +1,14 @@
+# Visual Studio và file biên dịch (tự tạo lại khi build)
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Dữ liệu lúc chạy: tự tạo từ App_Data/Mau ở lần chạy đầu
+CuuTroDaNang/App_Data/DuLieu/
+CuuTroDaNang/App_Data/SaoLuu/
+
+# Báo cáo nộp riêng
+*.docx
+~$*

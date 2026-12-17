@@ -1,0 +1,72 @@
+/* Màu, chữ, nút và nhãn dùng chung cho cả trang người dân lẫn trang quản lý */
+:root{
+  --navy:#0b2545; --bien:#0d2c3a; --ngoc:#13a89e; --phao:#ff7a1a; --phao-sang:#ff9447;
+  --c1:#9ad6f5; --c2:#fff0a3; --c3:#ff9f40; --c4:#ff5a4f; --c5:#c08bf0;
+  --nen:#f5f8fa; --mat:#fff; --chu:#122b38; --mo:#4e6773; --vien:#d3dfe4; --lien-ket:#0a6f80;
+  --bo:10px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Be Vietnam Pro","Segoe UI",sans-serif;font-size:16px;line-height:1.55;color:var(--chu);background:var(--nen)}
+h1,h2,h3{line-height:1.22;text-wrap:balance}
+a{color:var(--lien-ket);text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid var(--phao);outline-offset:2px}
+.an{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.nhay-toi{position:absolute;left:12px;top:-60px;background:#fff;color:#122b38;padding:10px 16px;border-radius:8px;z-index:100}
+.nhay-toi:focus{top:12px}
+.nut{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border:1px solid transparent;border-radius:8px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .18s,border-color .18s,transform .18s}
+.nut:active{transform:translateY(1px)}
+.nut.chinh{background:var(--phao);color:#1c0d02}
+.nut.chinh:hover{background:var(--phao-sang)}
+.nut.phu{background:transparent;border-color:var(--vien);color:var(--chu)}
+.nut.phu:hover{border-color:var(--mo)}
+.nut.nguy{background:#b3261e;color:#fff}
+.nut.nguy:hover{background:#c93a31}
+.nut:disabled{opacity:.5;cursor:not-allowed}
+.hang-nut{display:flex;flex-wrap:wrap;gap:10px}
+.nen-cap-1{background:var(--c1)}.nen-cap-2{background:var(--c2)}.nen-cap-3{background:var(--c3)}.nen-cap-4{background:var(--c4)}.nen-cap-5{background:var(--c5)}
+.o-cap{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:10px;font-weight:800;font-size:1.25rem;color:#14202a}
+.o-cap.nho{width:28px;height:28px;border-radius:7px;font-size:.95rem}
+.loi{background:#fde9e7;color:#8c1d18;border-radius:8px;padding:11px 15px;margin-block:12px}
+.thanh-cho{height:8px;border-radius:4px;background:rgba(120,150,162,.28);overflow:hidden}
+.thanh-cho i{display:block;height:100%;width:var(--p);border-radius:4px;background:var(--ngoc);animation:day-len .9s cubic-bezier(.2,.7,.2,1)}
+.thanh-cho.gan-day i{background:#f0a12e}.thanh-cho.day i{background:#e2463c}
+@keyframes day-len{from{width:0}}
+.ban-do{height:430px;border-radius:var(--bo);overflow:hidden;background:#dbe7ea;display:grid;place-items:center;text-align:center;isolation:isolate}
+.ban-do>p{padding:24px;color:#33505c}
+.chu-giai{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px;font-size:.9rem}
+.chu-giai li{display:flex;align-items:center;gap:7px}
+.chu-giai i{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+.chu-giai .diem{background:var(--ngoc);border-radius:3px}.chu-giai .yc{background:#0b2545;border-color:#fff}
+/* Vùng cảnh báo trên bản đồ tỏa sóng */
+.vung{position:relative;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#14202a;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.4)}
+.vung::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:3px solid var(--m);animation:toa 2.4s ease-out infinite}
+@keyframes toa{from{transform:scale(1);opacity:.9}to{transform:scale(2.5);opacity:0}}
+.ghim{width:18px;height:18px;border-radius:5px;background:var(--ngoc);border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.4)}
+.ghim.day{background:#e2463c}
+.so-yc{min-width:24px;height:24px;border-radius:12px;background:#0b2545;color:#fff;border:2px solid #fff;display:grid;place-items:center;font:700 12px/1 "Be Vietnam Pro","Segoe UI",sans-serif}
+.leaflet-container{font:inherit;font-size:.9rem}
+/* Hiện dần. Phần dưới màn hình được ẩn tạm bằng lớp "cho" cho tới khi cuộn tới. */
+.hien-dan{animation:hien-dan .5s cubic-bezier(.2,.7,.2,1) backwards}
+.hien-dan.cho{opacity:0;animation:none}
+@keyframes hien-dan{from{opacity:0;transform:translateY(16px)}}
+.trang-loi{display:grid;place-items:center;min-height:100vh;padding:24px}
+.trang-loi main{max-width:32em}.trang-loi p{margin-top:14px}
+/* Form yêu cầu cứu trợ, dùng ở cả trang người dân và trang quản lý */
+fieldset{border:0;padding:0;margin-bottom:30px}
+legend{font-size:1.2rem;font-weight:600;padding:0;margin-bottom:12px}
+.hai-cot{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.bon-cot{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.o-chon{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+.o-chon input{position:absolute!important;opacity:0;width:1px!important;min-height:0!important;height:1px}
+.o-chon span{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:1px solid var(--vien-o,#9db2bb);border-radius:22px;background:var(--mat);cursor:pointer;transition:background .15s,border-color .15s}
+.o-chon input:checked+span{background:var(--chon,var(--navy));border-color:var(--chon,var(--navy));color:var(--chon-chu,#fff)}
+.o-chon input:focus-visible+span{outline:3px solid var(--phao);outline-offset:2px}
+@media(max-width:900px){.hai-cot{grid-template-columns:1fr}.bon-cot{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .hien-dan.cho{opacity:1}
+}

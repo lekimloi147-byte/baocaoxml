@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{6B0E6C0B-3C55-4E0D-9A0E-5D1C8B7F2A41}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CuuTroDaNang</RootNamespace>
+    <AssemblyName>CuuTroDaNang</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <OutputPath>bin\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Configuration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CanhBao.aspx.cs">
+      <DependentUpon>CanhBao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Code\DiemCuoi.cs" />
+    <Compile Include="Code\DongBoSql.cs" />
+    <Compile Include="Code\GopYeuCau.cs" />
+    <Compile Include="Code\KhoXml.cs" />
+    <Compile Include="Code\KiemTraXsd.cs" />
+    <Compile Include="Code\LuocDo.cs" />
+    <Compile Include="Code\MatKhau.cs" />
+    <Compile Include="Code\NghiepVu.cs" />
+    <Compile Include="Code\TrangQuanLy.cs">
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Code\Xslt.cs" />
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DichVu.asmx.cs">
+      <DependentUpon>DichVu.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DiemSoTan.aspx.cs">
+      <DependentUpon>DiemSoTan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="GuiYeuCau.aspx.cs">
+      <DependentUpon>GuiYeuCau.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="QuanLy\CanhBao.aspx.cs">
+      <DependentUpon>CanhBao.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\CongCuXml.aspx.cs">
+      <DependentUpon>CongCuXml.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\DiemSoTan.aspx.cs">
+      <DependentUpon>DiemSoTan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\DoiMatKhau.aspx.cs">
+      <DependentUpon>DoiMatKhau.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\HangHoa.aspx.cs">
+      <DependentUpon>HangHoa.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\KhuVuc.aspx.cs">
+      <DependentUpon>KhuVuc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\LapPhieu.aspx.cs">
+      <DependentUpon>LapPhieu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\NhapHo.aspx.cs">
+      <DependentUpon>NhapHo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\NhatKy.aspx.cs">
+      <DependentUpon>NhatKy.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\PhieuCap.aspx.cs">
+      <DependentUpon>PhieuCap.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\QuanLy.Master.cs">
+      <DependentUpon>QuanLy.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\TaiKhoan.aspx.cs">
+      <DependentUpon>TaiKhoan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\TinhNguyenVien.aspx.cs">
+      <DependentUpon>TinhNguyenVien.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\TongQuan.aspx.cs">
+      <DependentUpon>TongQuan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\TraoDoi.aspx.cs">
+      <DependentUpon>TraoDoi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="QuanLy\YeuCau.aspx.cs">
+      <DependentUpon>YeuCau.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TraCuu.aspx.cs">
+      <DependentUpon>TraCuu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TrangChu.aspx.cs">
+      <DependentUpon>TrangChu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\LuocDo\CanhBao.xsd" />
+    <Content Include="App_Data\LuocDo\DiemSoTan.xsd" />
+    <Content Include="App_Data\LuocDo\HangHoa.xsd" />
+    <Content Include="App_Data\LuocDo\KhuVuc.xsd" />
+    <Content Include="App_Data\LuocDo\KieuChung.xsd" />
+    <Content Include="App_Data\LuocDo\NhatKy.xsd" />
+    <Content Include="App_Data\LuocDo\PhieuCap.xsd" />
+    <Content Include="App_Data\LuocDo\TaiKhoan.xsd" />
+    <Content Include="App_Data\LuocDo\TinhNguyenVien.xsd" />
+    <Content Include="App_Data\LuocDo\YeuCau.xsd" />
+    <Content Include="App_Data\Mau\CanhBao.xml" />
+    <Content Include="App_Data\Mau\DiemSoTan.xml" />
+    <Content Include="App_Data\Mau\HangHoa.xml" />
+    <Content Include="App_Data\Mau\KhuVuc.xml" />
+    <Content Include="App_Data\Mau\NhatKy.xml" />
+    <Content Include="App_Data\Mau\PhieuCap.xml" />
+    <Content Include="App_Data\Mau\TaiKhoan.xml" />
+    <Content Include="App_Data\Mau\TinhNguyenVien.xml" />
+    <Content Include="App_Data\Mau\YeuCau.xml" />
+    <Content Include="App_Data\Xslt\BieuDoCot.xslt" />
+    <Content Include="App_Data\Xslt\BieuDoTron.xslt" />
+    <Content Include="App_Data\Xslt\Cap.xslt" />
+    <Content Include="App_Data\Xslt\InDanhSach.xslt" />
+    <Content Include="App_Data\Xslt\InPhieu.xslt" />
+    <Content Include="App_Data\Xslt\Rss.xslt" />
+    <Content Include="BanDo.ashx" />
+    <Content Include="CanhBao.aspx" />
+    <Content Include="Cap.ashx" />
+    <Content Include="Content\bieu-tuong.svg" />
+    <Content Include="Content\chung.css" />
+    <Content Include="Content\dang-nhap.css" />
+    <Content Include="Content\in.css" />
+    <Content Include="Content\mau\HangHoa-loi.xml" />
+    <Content Include="Content\mau\YeuCau-phuong-gui.xml" />
+    <Content Include="Content\nguoi-dan.css" />
+    <Content Include="Content\quan-ly.css" />
+    <Content Include="DangNhap.ashx" />
+    <Content Include="DangXuat.ashx" />
+    <Content Include="Default.aspx" />
+    <Content Include="DichVu.asmx" />
+    <Content Include="DiemSoTan.aspx" />
+    <Content Include="DieuKhien\DanhMuc.ascx" />
+    <Content Include="DieuKhien\FormYeuCau.ascx" />
+    <Content Include="Global.asax" />
+    <Content Include="GuiYeuCau.aspx" />
+    <Content Include="Loi.aspx" />
+    <Content Include="NhanYeuCau.ashx" />
+    <Content Include="QuanLy\CanhBao.aspx" />
+    <Content Include="QuanLy\CongCuXml.aspx" />
+    <Content Include="QuanLy\DiemSoTan.aspx" />
+    <Content Include="QuanLy\DoiMatKhau.aspx" />
+    <Content Include="QuanLy\HangHoa.aspx" />
+    <Content Include="QuanLy\InPhieu.ashx" />
+    <Content Include="QuanLy\KhuVuc.aspx" />
+    <Content Include="QuanLy\LapPhieu.aspx" />
+    <Content Include="QuanLy\NhapHo.aspx" />
+    <Content Include="QuanLy\NhatKy.aspx" />
+    <Content Include="QuanLy\PhieuCap.aspx" />
+    <Content Include="QuanLy\QuanLy.Master" />
+    <Content Include="QuanLy\TaiKhoan.aspx" />
+    <Content Include="QuanLy\TinhHinh.ashx" />
+    <Content Include="QuanLy\TinhNguyenVien.aspx" />
+    <Content Include="QuanLy\TongQuan.aspx" />
+    <Content Include="QuanLy\TraoDoi.aspx" />
+    <Content Include="QuanLy\Xuat.ashx" />
+    <Content Include="QuanLy\YeuCau.aspx" />
+    <Content Include="Rss.ashx" />
+    <Content Include="Scripts\ban-do.js" />
+    <Content Include="Scripts\canh-bao-bien.js" />
+    <Content Include="Scripts\cho-gui.js" />
+    <Content Include="Scripts\chung.js" />
+    <Content Include="Scripts\quan-ly.js" />
+    <Content Include="Scripts\tong-quan.js" />
+    <Content Include="Site.Master" />
+    <Content Include="TraCuu.aspx" />
+    <Content Include="TrangChu.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="sw.js" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\DuLieu\" />
+    <Folder Include="App_Data\SaoLuu\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>52080</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52080/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
