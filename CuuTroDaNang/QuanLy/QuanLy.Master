@@ -1,0 +1,48 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="QuanLy.Master.cs" Inherits="CuuTroDaNang.QuanLyMaster" %>
+<!DOCTYPE html>
+<html lang="vi">
+<head runat="server">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<link rel="icon" href="~/Content/bieu-tuong.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&amp;display=swap" rel="stylesheet">
+<link href="~/Content/chung.css" rel="stylesheet">
+<link href="~/Content/quan-ly.css" rel="stylesheet">
+<asp:ContentPlaceHolder ID="Dau" runat="server" />
+</head>
+<body class="ql">
+<a class="nhay-toi" href="#noi-dung">Đến nội dung chính</a>
+<aside class="ben" id="ben">
+  <a class="ten-web" href="TongQuan.aspx"><img src="../Content/bieu-tuong.svg" alt="" width="34" height="34"><span>Cứu trợ Đà Nẵng</span></a>
+  <nav aria-label="Menu quản lý">
+    <% foreach (var nhom in Menu) { %>
+    <p><%: nhom.Key %></p>
+    <% foreach (var m in nhom.Value) { %><a href="<%: m[0] %>" <%= DangO(m[0]) ? "aria-current=\"page\"" : "" %>><%: m[1] %><% if (m[0] == "YeuCau.aspx") { %><b id="soCho" <%= SoCho == 0 ? "hidden" : "" %>><%= SoCho %></b><% } %></a><% } %>
+    <% } %>
+  </nav>
+</aside>
+<div class="than">
+  <header class="tren">
+    <button class="nut-menu" type="button" aria-expanded="false" aria-controls="ben">Menu</button>
+    <a href="../TrangChu.aspx" target="_blank" rel="noopener">Xem trang người dân</a>
+    <span class="ai"><strong><%: Trang.NguoiDung.Gt("hoTen") %></strong><small><%: NghiepVu.Nhan(Trang.NguoiDung.Gt("vaiTro")) %></small></span>
+    <a href="DoiMatKhau.aspx">Đổi mật khẩu</a>
+    <form method="post" action="../DangXuat.ashx"><button class="nut phu nho">Đăng xuất</button></form>
+  </header>
+  <main id="noi-dung">
+    <form id="mauChinh" runat="server" clientidmode="Static" novalidate>
+      <input type="hidden" name="hanhDong" id="hanhDong"><input type="hidden" name="khoa" id="khoa">
+      <asp:ContentPlaceHolder ID="NoiDung" runat="server" />
+    </form>
+  </main>
+</div>
+<div class="khay-tin" id="khayTin" popover="manual" role="status" aria-live="polite" data-tin="<%: ThongBao %>"></div>
+<dialog class="hop nho-gon" id="hopHoi"><h2 id="hoiTieuDe"></h2><p id="hoiNoiDung"></p><div class="hang-nut"><button type="button" class="nut phu" data-dong>Không</button><button type="button" class="nut nguy" id="hoiCo"></button></div></dialog>
+<script src="../Scripts/chung.js"></script>
+<script src="../Scripts/quan-ly.js"></script>
+<asp:ContentPlaceHolder ID="Cuoi" runat="server" />
+</body>
+</html>

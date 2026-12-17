@@ -1,0 +1,79 @@
+:root{
+  --dem:#07131f; --bien:#0d2c3a; --bot:#dcebed; --mo:#a9c2c8;
+  --phao:#ff7a1a; --phao-sang:#ff9447;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:"Be Vietnam Pro","Segoe UI",sans-serif;color:var(--bot);background:var(--dem);line-height:1.5}
+#canh{position:fixed;inset:0;width:100%;height:100%;display:block}
+.trang{position:relative;min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:48px;
+  padding:clamp(24px,6vh,64px) clamp(20px,5vw,80px)}
+h1{font-size:clamp(2rem,4.3vw,4rem);line-height:1.14;font-weight:800;letter-spacing:-.02em;color:#fff;max-width:13em;
+  filter:drop-shadow(0 3px 10px rgba(4,12,20,.7)) drop-shadow(0 0 calc(var(--set,0)*26px) rgba(190,220,255,var(--set,0)))}
+/* chữ nhấp nhô theo sóng, nước dâng lên hạ xuống bên trong chữ */
+.nuoc{display:inline-block;padding:.14em .04em;margin:-.14em -.04em;color:transparent;-webkit-background-clip:text;background-clip:text;
+  background-color:#fff;background-repeat:repeat-x;background-size:1.6em 1.5em;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 150' preserveAspectRatio='none'%3E%3Cpath d='M0 14Q40-12 80 14T160 14V150H0Z' fill='%2356c5cf'/%3E%3C/svg%3E");
+  animation:troi 4.2s ease-in-out calc(var(--i)*-.45s) infinite,chay 2.6s linear infinite,dang 9s ease-in-out infinite}
+@keyframes troi{0%,100%{transform:translateY(-.045em) rotate(-.9deg)}50%{transform:translateY(.065em) rotate(.9deg)}}
+@keyframes chay{to{background-position-x:-1.6em}}
+@keyframes dang{0%,100%{background-position-y:1.12em}50%{background-position-y:.62em}}
+.yen *{animation-play-state:paused!important}
+h1 .dong{display:block}
+.chu{display:inline-block;opacity:0;filter:blur(22px);transform:translateY(22px) scale(1.12);
+  animation:noi 1.5s cubic-bezier(.16,.8,.3,1) forwards;animation-delay:calc(.5s + var(--i)*.17s)}
+.phu{margin-top:14px;font-size:clamp(1rem,1.3vw,1.2rem);text-shadow:0 1px 12px rgba(4,12,20,.9)}
+.phu .chu{--i:10}
+@keyframes noi{to{opacity:1;filter:blur(0);transform:none}}
+.the{align-self:center;background:rgba(7,22,33,.66);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(220,235,237,.2);border-radius:14px;padding:28px;
+  opacity:0;animation:the 1s 1.9s ease-out forwards}
+@keyframes the{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.the h2{font-size:1.4rem;font-weight:600;color:#fff;margin-bottom:18px}
+label{display:block;font-size:.9rem;font-weight:500;margin:14px 0 6px}
+input{width:100%;font:inherit;color:#fff;background:rgba(4,14,22,.6);border:1px solid rgba(169,194,200,.45);
+  border-radius:8px;padding:11px 13px;transition:border-color .2s,box-shadow .2s}
+input:focus{outline:none;border-color:var(--phao-sang);box-shadow:0 0 0 3px rgba(255,122,26,.3)}
+button{font:inherit;cursor:pointer}
+.chinh{width:100%;margin-top:22px;padding:12px;border:0;border-radius:8px;background:var(--phao);color:#1c0d02;font-weight:600;
+  transition:background .2s,transform .2s}
+.chinh:hover{background:var(--phao-sang);transform:translateY(-1px)}
+.chinh:active{transform:none}
+.bao{font-size:.9rem;margin-top:12px;color:#ffc79e}
+.bao:empty{display:none}
+.dan{margin-top:20px;padding-top:18px;border-top:1px solid rgba(220,235,237,.18);font-size:.92rem}
+.dan a{color:#ffb27a;font-weight:500;text-underline-offset:3px}
+.the>*{position:relative}
+#giot{position:absolute;inset:0;width:100%;height:100%;border-radius:14px;pointer-events:none}
+#xong{animation-delay:.1s;align-self:start}
+.binhyen .nuoc{animation:troi 6s ease-in-out calc(var(--i)*-.45s) infinite,chay 2.6s linear infinite,rut 2.6s ease-in forwards}
+@keyframes rut{from{background-position-y:.85em}to{background-position-y:1.7em}}
+.binhyen #chon{display:none}
+#xong p{margin-bottom:4px}
+.thu{font-size:.82rem;color:var(--mo);margin-top:14px}
+.canhbao{margin-top:12px;display:inline-flex;align-items:center;gap:9px;font-weight:500;text-shadow:0 1px 12px rgba(4,12,20,.9);transition:opacity .6s}
+.canhbao i{width:13px;height:13px;border-radius:50%;background:var(--mc);box-shadow:0 0 0 4px color-mix(in srgb,var(--mc) 35%,transparent);transition:background .4s}
+.thanh{position:fixed;left:20px;bottom:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.thanh button,.thanh fieldset{color:var(--bot);background:rgba(7,22,33,.72);border:1px solid rgba(220,235,237,.3);border-radius:8px;padding:7px 13px;font-size:.85rem}
+.thanh button:hover{background:rgba(24,56,72,.85)}
+.thanh fieldset{display:flex;align-items:center;gap:4px;padding:3px 5px 3px 13px}
+.thanh fieldset span{margin-right:6px}
+.thanh fieldset button{border-color:transparent;background:none;min-width:30px;padding:4px 8px}
+.thanh fieldset button[aria-pressed=true]{background:var(--mc);color:#14202a;font-weight:600}
+:is(a,button):focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:820px){
+  .trang{grid-template-columns:minmax(0,1fr);gap:0;align-content:space-between;min-height:max(100%,900px);padding-bottom:72px}
+  .the{margin-top:300px;width:100%;max-width:440px;justify-self:center}
+  .thanh{position:relative;left:auto;bottom:auto;margin:-48px 20px 22px}
+}
+@media(prefers-reduced-motion:reduce){
+  .chu,.the,.nuoc{animation:none;opacity:1;filter:none;transform:none}
+  .nuoc{background-position-y:.9em}
+  .binhyen .nuoc{animation:none;background-position-y:1.7em}
+}
+.canhbao[hidden]{display:none}
+.chinh:disabled{opacity:.6;cursor:wait}
+body{transition:opacity .45s ease}
+body.roi{opacity:0}
+.dan a+a{margin-left:14px}
+@media(prefers-reduced-motion:reduce){body{transition:none}}
