@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File cố tình có lỗi để thử chức năng kiểm tra XSD -->
+<danhSachHangHoa>
+  <hangHoa ma="HH001">
+    <ten>Nước uống đóng chai 500 ml</ten>
+    <nhom>Nước uống</nhom>
+    <donVi>thùng</donVi>
+    <tonKho>-5</tonKho>
+    <nguongBao>100</nguongBao>
+    <dinhMuc>0.25</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH001">
+    <ten>Mì ăn liền</ten>
+    <nhom>Đồ ăn vặt</nhom>
+    <donVi>thùng</donVi>
+    <tonKho>nhiều</tonKho>
+    <nguongBao>80</nguongBao>
+    <dinhMuc>0.2</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="ABC">
+    <ten>Gạo</ten>
+    <donVi>kg</donVi>
+    <tonKho>1800</tonKho>
+    <nguongBao>500</nguongBao>
+    <dinhMuc>2</dinhMuc>
+  </hangHoa>
+</danhSachHangHoa>
