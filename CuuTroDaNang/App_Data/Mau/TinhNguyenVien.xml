@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachTinhNguyenVien>
+  <tinhNguyenVien ma="TNV001">
+    <hoTen>Lê Minh Quân</hoTen>
+    <gioiTinh>Nam</gioiTinh>
+    <sdt>0900000101</sdt>
+    <maKV>KV001</maKV>
+    <kyNang>Lái xuồng, bơi cứu hộ</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV002">
+    <hoTen>Trần Thu Hà</hoTen>
+    <gioiTinh>Nữ</gioiTinh>
+    <sdt>0900000102</sdt>
+    <maKV>KV003</maKV>
+    <kyNang>Sơ cấp cứu</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV003">
+    <hoTen>Nguyễn Văn Phúc</hoTen>
+    <gioiTinh>Nam</gioiTinh>
+    <sdt>0900000103</sdt>
+    <maKV>KV011</maKV>
+    <kyNang>Lái xe tải</kyNang>
+    <trangThai>LamNhiemVu</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV004">
+    <hoTen>Phạm Ngọc Anh</hoTen>
+    <gioiTinh>Nữ</gioiTinh>
+    <sdt>0900000104</sdt>
+    <maKV>KV006</maKV>
+    <kyNang>Điều dưỡng</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV005">
+    <hoTen>Hồ Đức Thịnh</hoTen>
+    <gioiTinh>Nam</gioiTinh>
+    <sdt>0900000105</sdt>
+    <maKV>KV012</maKV>
+    <kyNang>Sử dụng bộ đàm, dẫn đường</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV006">
+    <hoTen>Võ Thị Mai</hoTen>
+    <gioiTinh>Nữ</gioiTinh>
+    <sdt>0900000106</sdt>
+    <maKV>KV010</maKV>
+    <kyNang>Nấu ăn, hậu cần</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV007">
+    <hoTen>Đặng Quốc Bảo</hoTen>
+    <gioiTinh>Nam</gioiTinh>
+    <sdt>0900000107</sdt>
+    <maKV>KV008</maKV>
+    <kyNang>Sửa chữa điện</kyNang>
+    <trangThai>TamNghi</trangThai>
+  </tinhNguyenVien>
+  <tinhNguyenVien ma="TNV008">
+    <hoTen>Huỳnh Gia Hân</hoTen>
+    <gioiTinh>Nữ</gioiTinh>
+    <sdt>0900000108</sdt>
+    <maKV>KV007</maKV>
+    <kyNang>Tâm lý, chăm sóc trẻ em</kyNang>
+    <trangThai>SanSang</trangThai>
+  </tinhNguyenVien>
+</danhSachTinhNguyenVien>

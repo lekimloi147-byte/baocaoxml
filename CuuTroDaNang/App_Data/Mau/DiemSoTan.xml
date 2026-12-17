@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachDiemSoTan>
+  <diemSoTan ma="ST001">
+    <ten>Nhà văn hóa Hải Châu</ten>
+    <diaChi>Khu trung tâm phường Hải Châu</diaChi>
+    <maKV>KV001</maKV>
+    <sucChua>300</sucChua>
+    <soNguoi>85</soNguoi>
+    <viDo>16.0712</viDo>
+    <kinhDo>108.2188</kinhDo>
+    <sdt>0900000201</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST002">
+    <ten>Trường học Hòa Cường</ten>
+    <diaChi>Khu dân cư số 3, Hòa Cường</diaChi>
+    <maKV>KV002</maKV>
+    <sucChua>450</sucChua>
+    <soNguoi>120</soNguoi>
+    <viDo>16.0375</viDo>
+    <kinhDo>108.2205</kinhDo>
+    <sdt>0900000202</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST003">
+    <ten>Nhà thi đấu Thanh Khê</ten>
+    <diaChi>Khu thể thao Thanh Khê</diaChi>
+    <maKV>KV003</maKV>
+    <sucChua>600</sucChua>
+    <soNguoi>210</soNguoi>
+    <viDo>16.0665</viDo>
+    <kinhDo>108.1905</kinhDo>
+    <sdt>0900000203</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST004">
+    <ten>Trường học An Hải</ten>
+    <diaChi>Khu dân cư số 1, An Hải</diaChi>
+    <maKV>KV005</maKV>
+    <sucChua>350</sucChua>
+    <soNguoi>190</soNguoi>
+    <viDo>16.0600</viDo>
+    <kinhDo>108.2352</kinhDo>
+    <sdt>0900000204</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST005">
+    <ten>Trung tâm cộng đồng Sơn Trà</ten>
+    <diaChi>Khu dân cư số 5, Sơn Trà</diaChi>
+    <maKV>KV006</maKV>
+    <sucChua>250</sucChua>
+    <soNguoi>236</soNguoi>
+    <viDo>16.0905</viDo>
+    <kinhDo>108.2440</kinhDo>
+    <sdt>0900000205</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST006">
+    <ten>Trường học Ngũ Hành Sơn</ten>
+    <diaChi>Khu dân cư số 2, Ngũ Hành Sơn</diaChi>
+    <maKV>KV007</maKV>
+    <sucChua>400</sucChua>
+    <soNguoi>60</soNguoi>
+    <viDo>16.0090</viDo>
+    <kinhDo>108.2530</kinhDo>
+    <sdt>0900000206</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST007">
+    <ten>Ký túc xá Hòa Khánh</ten>
+    <diaChi>Khu đại học Hòa Khánh</diaChi>
+    <maKV>KV008</maKV>
+    <sucChua>800</sucChua>
+    <soNguoi>145</soNguoi>
+    <viDo>16.0700</viDo>
+    <kinhDo>108.1530</kinhDo>
+    <sdt>0900000207</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST008">
+    <ten>Nhà văn hóa Cẩm Lệ</ten>
+    <diaChi>Khu dân cư số 4, Cẩm Lệ</diaChi>
+    <maKV>KV010</maKV>
+    <sucChua>280</sucChua>
+    <soNguoi>130</soNguoi>
+    <viDo>16.0180</viDo>
+    <kinhDo>108.2030</kinhDo>
+    <sdt>0900000208</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST009">
+    <ten>Trường học Hòa Xuân</ten>
+    <diaChi>Khu dân cư số 6, Hòa Xuân</diaChi>
+    <maKV>KV011</maKV>
+    <sucChua>320</sucChua>
+    <soNguoi>298</soNguoi>
+    <viDo>15.9990</viDo>
+    <kinhDo>108.2210</kinhDo>
+    <sdt>0900000209</sdt>
+    <trangThai>MoCua</trangThai>
+  </diemSoTan>
+  <diemSoTan ma="ST010">
+    <ten>Nhà văn hóa Hòa Vang</ten>
+    <diaChi>Trung tâm xã Hòa Vang</diaChi>
+    <maKV>KV012</maKV>
+    <sucChua>200</sucChua>
+    <soNguoi>0</soNguoi>
+    <viDo>15.9940</viDo>
+    <kinhDo>108.1440</kinhDo>
+    <sdt>0900000210</sdt>
+    <trangThai>DongCua</trangThai>
+  </diemSoTan>
+</danhSachDiemSoTan>

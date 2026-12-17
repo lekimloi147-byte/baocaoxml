@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachHangHoa>
+  <hangHoa ma="HH001">
+    <ten>Nước uống đóng chai 500 ml</ten>
+    <nhom>Nước uống</nhom>
+    <donVi>thùng</donVi>
+    <tonKho>420</tonKho>
+    <nguongBao>100</nguongBao>
+    <dinhMuc>0.25</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH002">
+    <ten>Mì ăn liền</ten>
+    <nhom>Lương thực</nhom>
+    <donVi>thùng</donVi>
+    <tonKho>350</tonKho>
+    <nguongBao>80</nguongBao>
+    <dinhMuc>0.2</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH003">
+    <ten>Gạo</ten>
+    <nhom>Lương thực</nhom>
+    <donVi>kg</donVi>
+    <tonKho>1800</tonKho>
+    <nguongBao>500</nguongBao>
+    <dinhMuc>2</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH004">
+    <ten>Sữa hộp trẻ em</ten>
+    <nhom>Lương thực</nhom>
+    <donVi>hộp</donVi>
+    <tonKho>90</tonKho>
+    <nguongBao>120</nguongBao>
+    <dinhMuc>0</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH005">
+    <ten>Túi thuốc gia đình</ten>
+    <nhom>Y tế</nhom>
+    <donVi>túi</donVi>
+    <tonKho>140</tonKho>
+    <nguongBao>50</nguongBao>
+    <dinhMuc>0.25</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH006">
+    <ten>Áo phao</ten>
+    <nhom>Cứu sinh</nhom>
+    <donVi>chiếc</donVi>
+    <tonKho>210</tonKho>
+    <nguongBao>60</nguongBao>
+    <dinhMuc>1</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH007">
+    <ten>Chăn ấm</ten>
+    <nhom>Sinh hoạt</nhom>
+    <donVi>chiếc</donVi>
+    <tonKho>160</tonKho>
+    <nguongBao>70</nguongBao>
+    <dinhMuc>0.5</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH008">
+    <ten>Đèn pin sạc</ten>
+    <nhom>Sinh hoạt</nhom>
+    <donVi>chiếc</donVi>
+    <tonKho>38</tonKho>
+    <nguongBao>40</nguongBao>
+    <dinhMuc>0.25</dinhMuc>
+  </hangHoa>
+  <hangHoa ma="HH009">
+    <ten>Viên khử khuẩn nước</ten>
+    <nhom>Y tế</nhom>
+    <donVi>hộp</donVi>
+    <tonKho>260</tonKho>
+    <nguongBao>50</nguongBao>
+    <dinhMuc>0.25</dinhMuc>
+  </hangHoa>
+</danhSachHangHoa>

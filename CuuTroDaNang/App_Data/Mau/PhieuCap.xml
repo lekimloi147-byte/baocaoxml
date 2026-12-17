@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachPhieuCap>
+  <phieuCap ma="PC001">
+    <maYC>YC008</maYC>
+    <maTNV>TNV006</maTNV>
+    <nguoiLap>TK002</nguoiLap>
+    <ngayLap>{{-60h}}</ngayLap>
+    <trangThai>HoanThanh</trangThai>
+    <chiTiet>
+      <dong maHang="HH001" soLuong="2" />
+      <dong maHang="HH007" soLuong="4" />
+    </chiTiet>
+  </phieuCap>
+  <phieuCap ma="PC002">
+    <maYC>YC006</maYC>
+    <maTNV>TNV002</maTNV>
+    <nguoiLap>TK002</nguoiLap>
+    <ngayLap>{{-40h}}</ngayLap>
+    <trangThai>HoanThanh</trangThai>
+    <chiTiet>
+      <dong maHang="HH005" soLuong="1" />
+      <dong maHang="HH009" soLuong="1" />
+    </chiTiet>
+  </phieuCap>
+  <phieuCap ma="PC003">
+    <maYC>YC005</maYC>
+    <maTNV>TNV001</maTNV>
+    <nguoiLap>TK001</nguoiLap>
+    <ngayLap>{{-20h}}</ngayLap>
+    <trangThai>HoanThanh</trangThai>
+    <chiTiet>
+      <dong maHang="HH001" soLuong="1" />
+      <dong maHang="HH002" soLuong="1" />
+      <dong maHang="HH003" soLuong="6" />
+    </chiTiet>
+  </phieuCap>
+  <phieuCap ma="PC004">
+    <maYC>YC004</maYC>
+    <maTNV>TNV003</maTNV>
+    <nguoiLap>TK002</nguoiLap>
+    <ngayLap>{{-7h}}</ngayLap>
+    <trangThai>DangGiao</trangThai>
+    <chiTiet>
+      <dong maHang="HH002" soLuong="2" />
+      <dong maHang="HH003" soLuong="14" />
+      <dong maHang="HH007" soLuong="4" />
+      <dong maHang="HH004" soLuong="6" />
+    </chiTiet>
+  </phieuCap>
+</danhSachPhieuCap>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachCanhBao>
+  <canhBao ma="CB001">
+    <loai>Bão</loai>
+    <tieuDe>Bão mạnh áp sát Sơn Trà, gió giật cấp 12</tieuDe>
+    <noiDung>Người dân ở nhà cấp 4 và khu vực ven biển di chuyển đến điểm sơ tán trước 18 giờ. Tàu thuyền không ra khơi.</noiDung>
+    <capDo>4</capDo>
+    <maKV>KV006</maKV>
+    <batDau>{{-5h}}</batDau>
+    <ketThuc>{{+30d}}</ketThuc>
+    <hieuLuc>true</hieuLuc>
+    <nguoiTao>TK001</nguoiTao>
+  </canhBao>
+  <canhBao ma="CB002">
+    <loai>Ngập lụt</loai>
+    <tieuDe>Ngập sâu tại các khu thấp trũng Hòa Xuân</tieuDe>
+    <noiDung>Nước dâng 0,5 đến 1 mét ở khu dân cư ven sông. Ngắt cầu dao điện tầng trệt, không đi qua đường ngập.</noiDung>
+    <capDo>3</capDo>
+    <maKV>KV011</maKV>
+    <batDau>{{-3h}}</batDau>
+    <ketThuc>{{+20d}}</ketThuc>
+    <hieuLuc>true</hieuLuc>
+    <nguoiTao>TK002</nguoiTao>
+  </canhBao>
+  <canhBao ma="CB003">
+    <loai>Sạt lở đất</loai>
+    <tieuDe>Nguy cơ sạt lở các tuyến đường đồi núi Hòa Vang</tieuDe>
+    <noiDung>Đất đã no nước sau nhiều ngày mưa. Hạn chế đi lại ban đêm, theo dõi vết nứt quanh nhà.</noiDung>
+    <capDo>3</capDo>
+    <maKV>KV012</maKV>
+    <batDau>{{-8h}}</batDau>
+    <ketThuc>{{+20d}}</ketThuc>
+    <hieuLuc>true</hieuLuc>
+    <nguoiTao>TK001</nguoiTao>
+  </canhBao>
+  <canhBao ma="CB004">
+    <loai>Mưa lớn</loai>
+    <tieuDe>Mưa rất to kéo dài tại Hòa Khánh</tieuDe>
+    <noiDung>Lượng mưa dự kiến 150 đến 250 mm. Khơi thông cống rãnh trước nhà.</noiDung>
+    <capDo>2</capDo>
+    <maKV>KV008</maKV>
+    <batDau>{{-1h}}</batDau>
+    <ketThuc>{{+15d}}</ketThuc>
+    <hieuLuc>true</hieuLuc>
+    <nguoiTao>TK002</nguoiTao>
+  </canhBao>
+  <canhBao ma="CB005">
+    <loai>Triều cường</loai>
+    <tieuDe>Triều cường gây ngập ven biển Ngũ Hành Sơn</tieuDe>
+    <noiDung>Đã kết thúc, người dân trở lại sinh hoạt bình thường.</noiDung>
+    <capDo>2</capDo>
+    <maKV>KV007</maKV>
+    <batDau>{{-6d}}</batDau>
+    <ketThuc>{{-4d}}</ketThuc>
+    <hieuLuc>false</hieuLuc>
+    <nguoiTao>TK002</nguoiTao>
+  </canhBao>
+</danhSachCanhBao>

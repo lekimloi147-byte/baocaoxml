@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachKhuVuc>
+  <khuVuc ma="KV001">
+    <ten>Phường Hải Châu</ten>
+    <viDo>16.0680</viDo>
+    <kinhDo>108.2210</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV002">
+    <ten>Phường Hòa Cường</ten>
+    <viDo>16.0400</viDo>
+    <kinhDo>108.2180</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV003">
+    <ten>Phường Thanh Khê</ten>
+    <viDo>16.0640</viDo>
+    <kinhDo>108.1870</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV004">
+    <ten>Phường An Khê</ten>
+    <viDo>16.0530</viDo>
+    <kinhDo>108.1780</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV005">
+    <ten>Phường An Hải</ten>
+    <viDo>16.0620</viDo>
+    <kinhDo>108.2380</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV006">
+    <ten>Phường Sơn Trà</ten>
+    <viDo>16.0950</viDo>
+    <kinhDo>108.2480</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV007">
+    <ten>Phường Ngũ Hành Sơn</ten>
+    <viDo>16.0050</viDo>
+    <kinhDo>108.2580</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV008">
+    <ten>Phường Hòa Khánh</ten>
+    <viDo>16.0630</viDo>
+    <kinhDo>108.1500</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV009">
+    <ten>Phường Hải Vân</ten>
+    <viDo>16.1250</viDo>
+    <kinhDo>108.1250</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV010">
+    <ten>Phường Cẩm Lệ</ten>
+    <viDo>16.0150</viDo>
+    <kinhDo>108.2000</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV011">
+    <ten>Phường Hòa Xuân</ten>
+    <viDo>16.0020</viDo>
+    <kinhDo>108.2240</kinhDo>
+  </khuVuc>
+  <khuVuc ma="KV012">
+    <ten>Xã Hòa Vang</ten>
+    <viDo>15.9900</viDo>
+    <kinhDo>108.1400</kinhDo>
+  </khuVuc>
+</danhSachKhuVuc>

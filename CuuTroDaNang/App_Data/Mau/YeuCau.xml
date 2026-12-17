@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachYeuCau>
+  <yeuCau ma="YC001">
+    <hoTen>Nguyễn Thị Lan</hoTen>
+    <sdt>0900000301</sdt>
+    <maKV>KV006</maKV>
+    <diaChi>Tổ 12, gần bến cá</diaChi>
+    <soNguoi>6</soNguoi>
+    <treEm>2</treEm>
+    <nguoiGia>1</nguoiGia>
+    <nguoiBenh>1</nguoiBenh>
+    <nhuCau>Cần sơ tán, Thuốc men, Nước uống</nhuCau>
+    <ngayGui>{{-2h}}</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu>Nước đã vào nhà, có người cần thuốc huyết áp.</ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000001</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC002">
+    <hoTen>Trương Văn Hùng</hoTen>
+    <sdt>0900000302</sdt>
+    <maKV>KV011</maKV>
+    <diaChi>Tổ 4, đường ven sông</diaChi>
+    <soNguoi>4</soNguoi>
+    <treEm>1</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Nước uống, Lương thực</nhuCau>
+    <ngayGui>{{-3h}}</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000002</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC003">
+    <hoTen>Mai Thị Hoa</hoTen>
+    <sdt>0900000303</sdt>
+    <maKV>KV012</maKV>
+    <diaChi>Thôn 2, gần cầu treo</diaChi>
+    <soNguoi>5</soNguoi>
+    <treEm>0</treEm>
+    <nguoiGia>2</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Cần sơ tán, Áo phao</nhuCau>
+    <ngayGui>{{-4h}}</ngayGui>
+    <trangThai>DaDuyet</trangThai>
+    <ghiChu>Đường chính bị ngập.</ghiChu>
+    <nguon>ToTruong</nguon>
+    <maGoc>00000000000000000000000000000003</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC004">
+    <hoTen>Phan Quốc Việt</hoTen>
+    <sdt>0900000304</sdt>
+    <maKV>KV011</maKV>
+    <diaChi>Tổ 9, hẻm số 2</diaChi>
+    <soNguoi>7</soNguoi>
+    <treEm>3</treEm>
+    <nguoiGia>1</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Lương thực, Chăn màn</nhuCau>
+    <ngayGui>{{-9h}}</ngayGui>
+    <trangThai>DangGiao</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000004</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC005">
+    <hoTen>Lý Thị Kim</hoTen>
+    <sdt>0900000305</sdt>
+    <maKV>KV008</maKV>
+    <diaChi>Khu trọ sinh viên số 7</diaChi>
+    <soNguoi>3</soNguoi>
+    <treEm>0</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Nước uống, Lương thực</nhuCau>
+    <ngayGui>{{-1d}}</ngayGui>
+    <trangThai>HoanThanh</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>DienThoai</nguon>
+    <maGoc>00000000000000000000000000000005</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC006">
+    <hoTen>Bùi Thanh Sơn</hoTen>
+    <sdt>0900000306</sdt>
+    <maKV>KV003</maKV>
+    <diaChi>Tổ 21</diaChi>
+    <soNguoi>2</soNguoi>
+    <treEm>0</treEm>
+    <nguoiGia>1</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Thuốc men</nhuCau>
+    <ngayGui>{{-2d}}</ngayGui>
+    <trangThai>HoanThanh</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000006</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC007">
+    <hoTen>Ngô Văn Tài</hoTen>
+    <sdt>0900000307</sdt>
+    <maKV>KV002</maKV>
+    <diaChi>Tổ 15</diaChi>
+    <soNguoi>1</soNguoi>
+    <treEm>0</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Lương thực</nhuCau>
+    <ngayGui>{{-2d}}</ngayGui>
+    <trangThai>TuChoi</trangThai>
+    <ghiChu>Trùng với yêu cầu đã hỗ trợ trước đó.</ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000007</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC008">
+    <hoTen>Đỗ Thị Yến</hoTen>
+    <sdt>0900000308</sdt>
+    <maKV>KV010</maKV>
+    <diaChi>Tổ 8, nhà cấp 4</diaChi>
+    <soNguoi>4</soNguoi>
+    <treEm>2</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Chăn màn, Nước uống</nhuCau>
+    <ngayGui>{{-3d}}</ngayGui>
+    <trangThai>HoanThanh</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>DienThoai</nguon>
+    <maGoc>00000000000000000000000000000008</maGoc>
+  </yeuCau>
+  <yeuCau ma="YC009">
+    <hoTen>Cao Minh Trí</hoTen>
+    <sdt>0900000309</sdt>
+    <maKV>KV008</maKV>
+    <diaChi>Tổ 30</diaChi>
+    <soNguoi>3</soNguoi>
+    <treEm>1</treEm>
+    <nguoiGia>0</nguoiGia>
+    <nguoiBenh>0</nguoiBenh>
+    <nhuCau>Nước uống</nhuCau>
+    <ngayGui>{{-50m}}</ngayGui>
+    <trangThai>ChoDuyet</trangThai>
+    <ghiChu></ghiChu>
+    <nguon>Web</nguon>
+    <maGoc>00000000000000000000000000000009</maGoc>
+  </yeuCau>
+</danhSachYeuCau>

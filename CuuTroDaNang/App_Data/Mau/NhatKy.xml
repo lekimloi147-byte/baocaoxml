@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dữ liệu mô phỏng phục vụ đồ án, không phải thông tin thật -->
+<danhSachNhatKy>
+  <nhatKy ma="NK001">
+    <thoiGian>{{-5h}}</thoiGian>
+    <taiKhoan>hệ thống</taiKhoan>
+    <hanhDong>Khởi tạo</hanhDong>
+    <noiDung>Tạo dữ liệu mẫu ban đầu</noiDung>
+  </nhatKy>
+</danhSachNhatKy>

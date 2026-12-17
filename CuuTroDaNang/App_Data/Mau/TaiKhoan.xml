@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mật khẩu chỉ lưu dạng băm PBKDF2-SHA256 kèm muối, không lưu dạng thường -->
+<danhSachTaiKhoan>
+  <taiKhoan ma="TK001">
+    <tenDangNhap>quantri</tenDangNhap>
+    <hoTen>Nguyễn Quản Trị</hoTen>
+    <vaiTro>QuanTri</vaiTro>
+    <trangThai>HoatDong</trangThai>
+    <muoi>/5CyQ0Ni4Qcy20wD1DeurQ==</muoi>
+    <matKhauBam>K8g7fz6IWWt5mieKyoCJWjH15f5d/0tm66g1xQXhZqE=</matKhauBam>
+  </taiKhoan>
+  <taiKhoan ma="TK002">
+    <tenDangNhap>canbo</tenDangNhap>
+    <hoTen>Trần Cán Bộ</hoTen>
+    <vaiTro>CanBo</vaiTro>
+    <trangThai>HoatDong</trangThai>
+    <muoi>1oNqUu//rz14S+cnnorWoA==</muoi>
+    <matKhauBam>BjqtVCyihyqRmzMUGy/hybY0IQH0n+FrslWLVMEUdOw=</matKhauBam>
+  </taiKhoan>
+</danhSachTaiKhoan>
