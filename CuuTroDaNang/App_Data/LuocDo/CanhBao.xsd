@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:include schemaLocation="KieuChung.xsd"/>
+  <xs:element name="danhSachCanhBao">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="canhBao" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="loai"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="Bão"/><xs:enumeration value="Lũ lụt"/><xs:enumeration value="Mưa lớn"/><xs:enumeration value="Ngập lụt"/><xs:enumeration value="Sạt lở đất"/><xs:enumeration value="Triều cường"/><xs:enumeration value="Dông lốc"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="tieuDe" type="chuoiNgan"/>
+              <xs:element name="noiDung" type="chuoiDai"/>
+              <xs:element name="capDo" type="capDoRuiRo"/>
+              <xs:element name="maKV" type="maKhuVuc"/>
+              <xs:element name="batDau" type="xs:dateTime"/>
+              <xs:element name="ketThuc" type="xs:dateTime"/>
+              <xs:element name="hieuLuc" type="xs:boolean"/>
+              <xs:element name="nguoiTao" type="maTaiKhoan"/>
+            </xs:sequence>
+            <xs:attribute name="ma" use="required">
+              <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="CB[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <!-- Mã không được trùng nhau -->
+    <xs:key name="khoaChinhCanhBao"><xs:selector xpath="canhBao"/><xs:field xpath="@ma"/></xs:key>
+  </xs:element>
+</xs:schema>

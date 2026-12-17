@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:include schemaLocation="KieuChung.xsd"/>
+  <xs:element name="danhSachPhieuCap">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="phieuCap" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="maYC" type="maYeuCau"/>
+              <xs:element name="maTNV" type="maTinhNguyenVien"/>
+              <xs:element name="nguoiLap" type="maTaiKhoan"/>
+              <xs:element name="ngayLap" type="xs:dateTime"/>
+              <xs:element name="trangThai"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="DangGiao"/><xs:enumeration value="HoanThanh"/><xs:enumeration value="DaHuy"/></xs:restriction></xs:simpleType></xs:element>
+              <!-- Các dòng chi tiết nằm ngay trong phiếu: điểm mạnh của XML so với bảng quan hệ -->
+              <xs:element name="chiTiet">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="dong" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:attribute name="maHang" type="maHangHoa" use="required"/>
+                        <xs:attribute name="soLuong" type="soDuong" use="required"/>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="ma" use="required">
+              <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="PC[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+          <xs:unique name="hangKhongLapTrongPhieu"><xs:selector xpath="chiTiet/dong"/><xs:field xpath="@maHang"/></xs:unique>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <!-- Mã không được trùng nhau -->
+    <xs:key name="khoaChinhPhieuCap"><xs:selector xpath="phieuCap"/><xs:field xpath="@ma"/></xs:key>
+  </xs:element>
+</xs:schema>

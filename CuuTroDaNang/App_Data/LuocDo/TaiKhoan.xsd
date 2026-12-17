@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:include schemaLocation="KieuChung.xsd"/>
+  <xs:element name="danhSachTaiKhoan">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="taiKhoan" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="tenDangNhap"><xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="[a-z0-9._]{3,30}"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="hoTen" type="chuoiNgan"/>
+              <xs:element name="vaiTro"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="QuanTri"/><xs:enumeration value="CanBo"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="trangThai"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="HoatDong"/><xs:enumeration value="Khoa"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="muoi" type="xs:base64Binary"/>
+              <xs:element name="matKhauBam" type="xs:base64Binary"/>
+            </xs:sequence>
+            <xs:attribute name="ma" use="required">
+              <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="TK[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <!-- Mã không được trùng nhau -->
+    <xs:key name="khoaChinhTaiKhoan"><xs:selector xpath="taiKhoan"/><xs:field xpath="@ma"/></xs:key>
+    <xs:unique name="tenDangNhapDuyNhat"><xs:selector xpath="taiKhoan"/><xs:field xpath="tenDangNhap"/></xs:unique>
+  </xs:element>
+</xs:schema>

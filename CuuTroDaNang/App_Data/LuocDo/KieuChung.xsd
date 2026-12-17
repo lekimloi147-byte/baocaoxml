@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Các kiểu dữ liệu dùng chung, được các lược đồ khác nạp bằng xs:include -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:simpleType name="chuoiNgan"><xs:restriction base="xs:string"><xs:minLength value="1"/><xs:maxLength value="150"/><xs:pattern value="\S(.*\S)?"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="chuoiDai"><xs:restriction base="xs:string"><xs:maxLength value="1000"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="soDienThoai"><xs:restriction base="xs:string"><xs:pattern value="0[0-9]{9}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="soKhongAm"><xs:restriction base="xs:int"><xs:minInclusive value="0"/><xs:maxInclusive value="1000000"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="soDuong"><xs:restriction base="xs:int"><xs:minInclusive value="1"/><xs:maxInclusive value="1000000"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="capDoRuiRo"><xs:restriction base="xs:int"><xs:minInclusive value="1"/><xs:maxInclusive value="5"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="viDo"><xs:restriction base="xs:decimal"><xs:minInclusive value="14"/><xs:maxInclusive value="18"/><xs:fractionDigits value="6"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="kinhDo"><xs:restriction base="xs:decimal"><xs:minInclusive value="106"/><xs:maxInclusive value="113"/><xs:fractionDigits value="6"/></xs:restriction></xs:simpleType>
+  <!-- Mã gốc do máy tạo ra yêu cầu sinh ngẫu nhiên, không trùng giữa các máy -->
+  <xs:simpleType name="maGoc"><xs:restriction base="xs:string"><xs:pattern value="[0-9a-f]{32}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="maKhuVuc"><xs:restriction base="xs:string"><xs:pattern value="KV[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="maTaiKhoan"><xs:restriction base="xs:string"><xs:pattern value="TK[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="maTinhNguyenVien"><xs:restriction base="xs:string"><xs:pattern value="TNV[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="maHangHoa"><xs:restriction base="xs:string"><xs:pattern value="HH[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+  <xs:simpleType name="maYeuCau"><xs:restriction base="xs:string"><xs:pattern value="YC[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+</xs:schema>

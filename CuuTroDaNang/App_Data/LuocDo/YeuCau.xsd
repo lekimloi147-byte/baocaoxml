@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:include schemaLocation="KieuChung.xsd"/>
+  <xs:element name="danhSachYeuCau">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="yeuCau" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="hoTen" type="chuoiNgan"/>
+              <xs:element name="sdt" type="soDienThoai"/>
+              <xs:element name="maKV" type="maKhuVuc"/>
+              <xs:element name="diaChi" type="chuoiNgan"/>
+              <xs:element name="soNguoi" type="soDuong"/>
+              <xs:element name="treEm" type="soKhongAm"/>
+              <xs:element name="nguoiGia" type="soKhongAm"/>
+              <xs:element name="nguoiBenh" type="soKhongAm"/>
+              <xs:element name="nhuCau" type="chuoiNgan"/>
+              <xs:element name="ngayGui" type="xs:dateTime"/>
+              <xs:element name="trangThai"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="ChoDuyet"/><xs:enumeration value="DaDuyet"/><xs:enumeration value="DangGiao"/><xs:enumeration value="HoanThanh"/><xs:enumeration value="TuChoi"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="ghiChu" type="chuoiDai"/>
+              <xs:element name="nguon"><xs:simpleType><xs:restriction base="xs:string"><xs:enumeration value="Web"/><xs:enumeration value="DienThoai"/><xs:enumeration value="BoDam"/><xs:enumeration value="ToTruong"/><xs:enumeration value="TrucTiep"/></xs:restriction></xs:simpleType></xs:element>
+              <xs:element name="maGoc" type="maGoc"/>
+            </xs:sequence>
+            <xs:attribute name="ma" use="required">
+              <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="YC[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <!-- Mã không được trùng nhau -->
+    <xs:key name="khoaChinhYeuCau"><xs:selector xpath="yeuCau"/><xs:field xpath="@ma"/></xs:key>
+    <!-- Nhờ mã gốc không trùng mà gộp file từ nhiều máy không bị nhân đôi yêu cầu -->
+    <xs:unique name="maGocKhongTrung"><xs:selector xpath="yeuCau"/><xs:field xpath="maGoc"/></xs:unique>
+  </xs:element>
+</xs:schema>

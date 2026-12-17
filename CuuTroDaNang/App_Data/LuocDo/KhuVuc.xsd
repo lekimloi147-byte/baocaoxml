@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  <xs:include schemaLocation="KieuChung.xsd"/>
+  <xs:element name="danhSachKhuVuc">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="khuVuc" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ten" type="chuoiNgan"/>
+              <xs:element name="viDo" type="viDo"/>
+              <xs:element name="kinhDo" type="kinhDo"/>
+            </xs:sequence>
+            <xs:attribute name="ma" use="required">
+              <xs:simpleType><xs:restriction base="xs:string"><xs:pattern value="KV[0-9]{3,6}"/></xs:restriction></xs:simpleType>
+            </xs:attribute>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+    <!-- Mã không được trùng nhau -->
+    <xs:key name="khoaChinhKhuVuc"><xs:selector xpath="khuVuc"/><xs:field xpath="@ma"/></xs:key>
+  </xs:element>
+</xs:schema>
